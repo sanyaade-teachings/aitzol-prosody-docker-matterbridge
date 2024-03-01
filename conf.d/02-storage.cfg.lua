@@ -21,11 +21,13 @@ storage = {
 archive_expires_after = "1y"
 
 -- bandwith limits
-limits = {
-    c2s = {
-        rate = "10kb/s";
-    };
-    s2sin = {
-        rate = "30kb/s";
-    };
-}
+--limits = {
+    --c2s = {
+        --rate = "10kb/s";
+    --};
+    --s2sin = {
+        --rate = "30kb/s";
+    --};
+--}
+
+http_max_content_size = os.getenv("HTTP_MAX_CONTENT_SIZE") or 1024 * 1024 * 10 -- Default is 10MB
