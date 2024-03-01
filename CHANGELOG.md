@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.3.2
+
+* Added Firewall module with optional custom blacklist
+
 ## v1.3.1
 
 * Added optional Firewall module for testing
