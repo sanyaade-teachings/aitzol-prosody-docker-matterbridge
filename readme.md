@@ -149,7 +149,7 @@ docker build -t prosody/xmpp .
 Next I recommend using a ```docker-compose.yml``` file:
 
 ```yaml
-version: '3.7'
+version: '3.9'
 
 services:
   server:
