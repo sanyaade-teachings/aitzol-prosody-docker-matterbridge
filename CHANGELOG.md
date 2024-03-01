@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.3.0
+
+* Update to Debian Bookworm
+* Updated to Prosody version [0.12.4] (https://blog.prosody.im/prosody-0.12.4-released/)
+
 ## v1.2.9
 
 * Updated to Prosody version 0.12.3.
