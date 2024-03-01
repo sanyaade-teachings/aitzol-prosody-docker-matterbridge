@@ -1,0 +1,5 @@
+/*Customize nicks from X to XMPP*/
+result = nick
+if(nick == "Nekane Nekane") {
+   result = "Amona Nekane"
+}

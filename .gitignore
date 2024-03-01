@@ -1,0 +1,7 @@
+data/*
+certs/
+matterbrige/*.t*
+tests/certs/
+tests/venv/
+tests/__pycache__/
+*.swp
