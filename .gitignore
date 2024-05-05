@@ -3,6 +3,5 @@ certs/
 extras/matterbridge/*.t*
 tests/certs/
 tests/venv/
-tests/bats/*
 tests/__pycache__/
 *.swp
