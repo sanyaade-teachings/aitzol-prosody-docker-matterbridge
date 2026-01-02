@@ -11,6 +11,13 @@
 
 Added a test to check that no deprecated config settings are used.
 
+## v 1.3.3
+
+* Updated to LuaRocks 3.12.2
+* Updated to Lua 5.4
+* Updated to Prosody 0.12.5
+* Removed unused luarocks
+
 ## v1.3.2
 
 * Added Firewall module with optional custom blacklist
